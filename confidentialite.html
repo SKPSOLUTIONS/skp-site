@@ -7,9 +7,7 @@
 <meta name="description" content="Comment SKP Solutions traite vos données personnelles : finalités, durées de conservation, destinataires et exercice de vos droits.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://skp-solutions.fr/confidentialite.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -57,7 +55,7 @@
 
   <h2>Le principe, en une phrase</h2>
   <p>
-    Je collecte uniquement les informations nécessaires pour répondre à votre demande et réaliser la mission que vous me confiez. <strong>Vos données ne sont ni vendues, ni cédées, ni utilisées à des fins publicitaires</strong>, et aucun cookie de traçage n'est déposé sur ce site.
+    Je collecte uniquement les informations nécessaires pour répondre à votre demande et réaliser la mission que vous me confiez. <strong>Vos données ne sont ni vendues, ni cédées, ni utilisées à des fins publicitaires</strong>, et aucun cookie publicitaire ou de mesure d'audience n'est déposé sur ce site.
   </p>
 
   <h2>Responsable du traitement</h2>
@@ -115,6 +113,7 @@
   <ul>
     <li><strong>Formspree</strong> — acheminement des messages envoyés depuis le formulaire de contact&nbsp;;</li>
     <li><strong>Vercel</strong> — hébergement du site&nbsp;;</li>
+    <li><strong>Google</strong> — affichage de la carte Google Maps sur la page Contact, uniquement si vous l'avez accepté&nbsp;;</li>
     <li>le prestataire de messagerie électronique et l'expert-comptable de la société, pour les pièces relevant de leurs missions respectives.</li>
   </ul>
   <p>
@@ -124,12 +123,21 @@
     Les rapports d'expertise et les informations relatives à votre bien restent strictement confidentiels et ne sont communiqués à aucun tiers sans votre accord écrit.
   </p>
 
-  <h2>Cookies et traceurs</h2>
+  <h2 id="cookies">Cookies et traceurs</h2>
   <p>
-    Ce site ne dépose aucun cookie publicitaire, de mesure d'audience ou de traçage comportemental. Aucun bandeau de consentement n'est donc nécessaire.
+    Ce site ne dépose aucun cookie publicitaire, de mesure d'audience ou de traçage comportemental. Les polices de caractères sont hébergées directement sur le site&nbsp;: leur chargement ne transmet aucune donnée à un tiers.
   </p>
   <p>
-    Les polices de caractères sont chargées depuis Google Fonts, ce qui implique la transmission de votre adresse IP au service au moment du chargement. L'envoi du formulaire transmet vos données à Formspree.
+    <strong>Mémorisation de votre choix (strictement nécessaire).</strong> Lors de votre première visite, une fenêtre vous permet d'accepter, de refuser ou de personnaliser les contenus soumis à consentement. Votre choix est enregistré dans votre navigateur (stockage local, clé «&nbsp;skp_consentement&nbsp;») pendant 6 mois, puis la question vous est posée à nouveau. Ce traceur, indispensable pour respecter votre choix, est exempté de consentement.
+  </p>
+  <p>
+    <strong>Contenus externes — Google Maps (soumis à votre accord).</strong> La page Contact peut afficher la carte Google Maps de ma fiche d'établissement. Elle ne se charge qu'après votre accord. Une fois chargée, Google peut déposer des cookies et recevoir votre adresse IP, selon ses propres règles de confidentialité (<a href="https://policies.google.com/privacy?hl=fr" rel="noopener">policies.google.com/privacy</a>). Sans votre accord, la carte reste remplacée par un simple lien.
+  </p>
+  <p>
+    Vous pouvez modifier ou retirer votre consentement à tout moment, aussi simplement que vous l'avez donné, via le lien «&nbsp;Gérer les cookies&nbsp;» présent en bas de chaque page. Refuser n'empêche pas d'utiliser le site.
+  </p>
+  <p>
+    L'envoi du formulaire de contact transmet vos données à Formspree, dans les conditions décrites plus haut.
   </p>
 
   <h2>Vos droits</h2>
@@ -153,7 +161,7 @@
     Cette politique peut être mise à jour pour tenir compte d'évolutions légales ou techniques. La date de dernière révision figure ci-dessous.
   </p>
 
-  <p class="maj">Dernière mise à jour&nbsp;: août 2026.</p>
+  <p class="maj">Dernière mise à jour&nbsp;: décembre 2026.</p>
 
 </div>
 </main>
@@ -206,6 +214,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="cgv.html">CGV</a></li>
+        <li><a href="confidentialite.html#cookies" data-cookies-ouvrir>Gérer les cookies</a></li>
       </ul>
     </div>
   </div>
@@ -235,5 +244,6 @@
   })();
 </script>
 
+<script src="cookies.js" defer></script>
 </body>
 </html>

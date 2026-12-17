@@ -14,10 +14,7 @@
 <meta property="og:url" content="https://skp-solutions.fr/">
 <meta property="og:image" content="https://skp-solutions.fr/assets/apercu-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 
 <script type="application/ld+json">
@@ -534,7 +531,7 @@
 <section class="bloc bloc--encre pourquoi">
   <div class="contenu pourquoi__grille">
     <div class="pourquoi__visuel">
-      <img src="assets/chantier.jpg" alt="Relevé technique sur chantier">
+      <img src="assets/chantier.jpg" alt="Stéphane Guillain, casque SKP Solutions, en inspection de toiture">
     </div>
     <div>
       <p class="surtitre">Pourquoi un expert indépendant</p>
@@ -733,6 +730,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="cgv.html">CGV</a></li>
+        <li><a href="confidentialite.html#cookies" data-cookies-ouvrir>Gérer les cookies</a></li>
       </ul>
     </div>
   </div>
@@ -770,5 +768,6 @@
   })();
 </script>
 
+<script src="cookies.js" defer></script>
 </body>
 </html>

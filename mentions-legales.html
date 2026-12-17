@@ -7,9 +7,7 @@
 <meta name="description" content="Mentions légales du site SKP Solutions, expertise bâtiment indépendante à Sainte-Pazanne.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://skp-solutions.fr/mentions-legales.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -109,7 +107,7 @@
     Le traitement des données transmises via le formulaire de contact est décrit dans la <a href="confidentialite.html">politique de confidentialité</a>.
   </p>
   <p>
-    Ce site ne dépose aucun cookie de mesure d'audience, de publicité ni de traçage. Les polices de caractères sont chargées depuis le service Google Fonts, et le formulaire de contact est traité par le prestataire Formspree.
+    Ce site ne dépose aucun cookie de mesure d'audience, de publicité ni de traçage. Les polices de caractères sont hébergées directement sur le site. La carte Google Maps de la page Contact ne se charge qu'avec votre accord, que vous pouvez donner ou retirer à tout moment via le lien «&nbsp;Gérer les cookies&nbsp;» en bas de page. Le formulaire de contact est traité par le prestataire Formspree.
   </p>
 
   <h2>Droit applicable</h2>
@@ -117,7 +115,7 @@
     Les présentes mentions sont soumises au droit français. Tout litige relatif à leur interprétation ou à leur exécution relève de la compétence des tribunaux français.
   </p>
 
-  <p class="maj">Dernière mise à jour&nbsp;: août 2026.</p>
+  <p class="maj">Dernière mise à jour&nbsp;: décembre 2026.</p>
 
 </div>
 </main>
@@ -170,6 +168,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="cgv.html">CGV</a></li>
+        <li><a href="confidentialite.html#cookies" data-cookies-ouvrir>Gérer les cookies</a></li>
       </ul>
     </div>
   </div>
@@ -199,5 +198,6 @@
   })();
 </script>
 
+<script src="cookies.js" defer></script>
 </body>
 </html>

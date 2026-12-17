@@ -14,10 +14,7 @@
 <meta property="og:url" content="https://skp-solutions.fr/contact.html">
 <meta property="og:image" content="https://skp-solutions.fr/assets/apercu-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 
 <style>
@@ -387,6 +384,28 @@
   </div>
 </section>
 
+<!-- ============ CARTE (chargée uniquement après consentement) ============ -->
+<section class="bloc">
+  <div class="contenu secteur__grille">
+    <div>
+      <p class="surtitre">Me situer</p>
+      <h2>Basé à Sainte-Pazanne,<br>au cœur du pays de Retz</h2>
+      <p class="chapo">
+        Les rendez-vous ont lieu sur le bien à expertiser&nbsp;: c'est moi qui me déplace. Ma fiche Google regroupe les avis de mes clients et mes dernières publications.
+      </p>
+      <p style="margin-top:22px"><a class="btn btn--contour" href="https://maps.google.com/?cid=13935534421076450980" target="_blank" rel="noopener">Voir ma fiche Google</a></p>
+    </div>
+    <div class="consent-embed" data-consent="externe" data-title="Carte Google Maps — SKP Solutions, Sainte-Pazanne" data-src="https://maps.google.com/maps?q=SKP%20SOLUTIONS%20Expert%20b%C3%A2timent%2C%201%20rue%20des%20Oliviers%2C%2044680%20Sainte-Pazanne&amp;z=13&amp;output=embed">
+      <div class="consent-embed__info">
+        <strong>Carte Google Maps</strong>
+        Cette carte est fournie par Google, qui peut déposer des cookies. Elle ne s'affiche qu'avec votre accord.
+        <br><a class="btn btn--plein" href="#" data-consent-activer="externe">Afficher la carte</a>
+        <br><a href="https://maps.google.com/?cid=13935534421076450980" target="_blank" rel="noopener">Ou ouvrir dans Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <!-- ============ PIED DE PAGE ============ -->
@@ -448,6 +467,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="cgv.html">CGV</a></li>
+        <li><a href="confidentialite.html#cookies" data-cookies-ouvrir>Gérer les cookies</a></li>
       </ul>
     </div>
   </div>
@@ -482,5 +502,6 @@
   })();
 </script>
 
+<script src="cookies.js" defer></script>
 </body>
 </html>

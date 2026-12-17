@@ -14,10 +14,7 @@
 <meta property="og:url" content="https://skp-solutions.fr/blog.html">
 <meta property="og:image" content="https://skp-solutions.fr/assets/apercu-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 
 <style>
@@ -113,6 +110,20 @@
   .billets { grid-template-columns: 1fr; }
   .final__actions .btn { width: 100%; justify-content: center; }
 }
+
+/* -- Actualités (publications de la fiche Google) -- */
+.actus { display: grid; gap: 22px; }
+.actu { background: var(--blanc); border: 1px solid var(--ligne); border-radius: 10px; padding: 30px 32px; display: grid; grid-template-columns: 170px 1fr; gap: 28px; }
+.actu__date { font-size: 13px; color: var(--texte-doux); line-height: 1.5; }
+.actu__date strong { display: block; font-family: var(--titre); font-weight: 400; font-size: 22px; color: var(--bleu); }
+.actu h3 { font-size: 22px; line-height: 1.25; margin: 10px 0 12px; }
+.actu p { font-size: 15px; color: var(--texte-doux); }
+.actu p + p, .actu ul + p { margin-top: 12px; }
+.actu ul { margin-top: 12px; display: grid; gap: 6px; font-size: 15px; color: var(--texte-doux); }
+.actu ul li { padding-left: 18px; position: relative; }
+.actu ul li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; border-radius: 50%; background: var(--bleu); }
+.actu .btn { margin-top: 20px; }
+@media (max-width: 760px) { .actu { grid-template-columns: 1fr; gap: 10px; padding: 24px 22px; } }
 </style>
 </head>
 
@@ -182,6 +193,47 @@
         </a>
       </div>
     </article>
+  </div>
+</section>
+
+<!-- ============ ACTUALITÉS (publications de la fiche Google) ============ -->
+<section class="bloc">
+  <div class="contenu">
+    <div class="entete-bloc">
+      <p class="surtitre">Actualités</p>
+      <h2>Les dernières nouvelles de SKP Solutions</h2>
+      <p class="chapo">
+        Les publications de ma fiche Google, reprises ici&nbsp;: interventions dans les médias, retours de terrain, informations utiles.
+      </p>
+    </div>
+
+    <div class="actus">
+
+      <article class="actu">
+        <div class="actu__date"><strong>16 déc.</strong>2026<br>Fiche Google</div>
+        <div>
+          <span class="etiquette">Dans les médias</span>
+          <h3>SKP Solutions dans le journal de France 3&nbsp;: fissures et retrait-gonflement des argiles</h3>
+          <p>
+            Les fissures sur une maison peuvent être le signe de désordres plus importants, notamment lorsqu'elles sont liées au phénomène de retrait-gonflement des argiles (RGA). Dans ce reportage, je suis intervenu en tant qu'expert indépendant en bâtiment pour apporter mon éclairage sur ces problématiques qui touchent de nombreux propriétaires.
+          </p>
+          <p>
+            Comprendre l'origine des fissures est essentiel. Le diagnostic nécessite une analyse des désordres, de leur évolution, de l'environnement du bâtiment et des éventuels mouvements du sol. J'accompagne les particuliers dans&nbsp;:
+          </p>
+          <ul>
+            <li>l'analyse et le diagnostic des fissures&nbsp;;</li>
+            <li>la recherche des causes potentielles des désordres&nbsp;;</li>
+            <li>l'évaluation des risques et des évolutions possibles&nbsp;;</li>
+            <li>l'accompagnement technique des dossiers sinistres et assurances.</li>
+          </ul>
+          <p>
+            Vous constatez des fissures sur votre maison, ou vous avez un doute sur leur origine ou sur une éventuelle prise en charge par votre assurance&nbsp;? Ne restez pas sans réponse.
+          </p>
+          <a class="btn btn--contour" href="https://maps.google.com/?cid=13935534421076450980" target="_blank" rel="noopener">Voir la vidéo sur ma fiche Google</a>
+        </div>
+      </article>
+
+    </div>
   </div>
 </section>
 
@@ -314,6 +366,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="cgv.html">CGV</a></li>
+        <li><a href="confidentialite.html#cookies" data-cookies-ouvrir>Gérer les cookies</a></li>
       </ul>
     </div>
   </div>
@@ -348,5 +401,6 @@
   })();
 </script>
 
+<script src="cookies.js" defer></script>
 </body>
 </html>
