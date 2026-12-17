@@ -7,13 +7,13 @@
   'use strict';
 
   var CLE = 'skp_consentement';
-  var VERSION = 1;
+  var VERSION = 2;
   var DUREE_MS = 182 * 24 * 60 * 60 * 1000; // environ 6 mois (recommandation CNIL)
 
   var CATEGORIES = {
     externe: {
-      titre: 'Contenus externes (Google Maps)',
-      texte: "Affiche la carte Google Maps de ma fiche d'établissement. Google peut alors déposer des cookies et recevoir votre adresse IP."
+      titre: 'Contenus externes (Google Maps, YouTube)',
+      texte: "Affiche la carte Google Maps de ma fiche d'établissement et les vidéos YouTube du blog. Google peut alors déposer des cookies et recevoir votre adresse IP."
     }
   };
 
@@ -56,7 +56,7 @@
           f.title = bloc.getAttribute('data-title') || 'Contenu externe';
           f.loading = 'lazy';
           f.referrerPolicy = 'no-referrer-when-downgrade';
-          f.setAttribute('allowfullscreen', '');
+          f.setAttribute('allowfullscreen', ''); f.allow = 'encrypted-media; picture-in-picture; fullscreen';
           bloc.classList.add('consent-embed--actif');
           bloc.appendChild(f);
         }
@@ -91,7 +91,7 @@
       '<div class="cookies__boite">' +
         '<p class="cookies__titre" id="cookies-titre">Vos choix sur les cookies</p>' +
         '<p class="cookies__texte" id="cookies-texte">Ce site ne dépose aucun cookie publicitaire ni de mesure d\u2019audience. ' +
-        'Avec votre accord, il affiche un contenu externe (carte Google Maps) qui peut déposer des cookies. ' +
+        'Avec votre accord, il affiche des contenus externes (carte Google Maps, vidéos YouTube) qui peuvent déposer des cookies. ' +
         'Vous pouvez modifier votre choix à tout moment via le lien \u00ab\u00a0Gérer les cookies\u00a0\u00bb en bas de page. ' +
         '<a href="confidentialite.html#cookies">En savoir plus</a></p>' +
         '<div class="cookies__details" hidden>' +
